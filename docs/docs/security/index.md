@@ -39,6 +39,7 @@ sequenceDiagram
 | NextAuth / OIDC | Browser session authentication |
 | Keycloak | Identity provider, service accounts, token exchange |
 | OpenFGA | Relationship and scope authorization (ReBAC) |
+| Centralized Authorization Service (CAS) | Authorization decisions for BFF resource routes, Dynamic Agents chat and workflows, plus shareable-resource tuple reconciliation; other paths still call OpenFGA directly ([CAS Coverage and Migration Gaps](./rbac/cas-coverage-gaps.md)) |
 | AgentGateway | MCP route enforcement — jwtAuth + extAuthz |
 | Agent Context HMAC | Per-agent tool policy via signed request headers |
 | Audit service | Central audit log ingestion and querying |
